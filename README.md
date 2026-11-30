@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |AKASH NB | **Reg. No.:** |26017368 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |29-11-2026| **Batch / Section:** | |
 
 # EXP-4
 EXP. NO. 4. 		HALFWAVE  AND FULL WAVE  RECTIFIERS
